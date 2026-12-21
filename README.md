@@ -473,6 +473,7 @@ footer
     width: 100%;
     bottom:0;
 }
+```
 
 ## OUTPUT:
 ![alt text](image.png)
