@@ -480,7 +480,5 @@ footer
 ![alt text](image-2.png)
 ![alt text](image-1.png)
 ![alt text](image-3.png)
-
-
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
